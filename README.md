@@ -37,4 +37,7 @@ The updated visitor count is displayed on the LCD in real time.
 
 ---
 
-## 📂 Project Structure
+---
+
+## 📖 Project Report
+For detailed explanation, refer to the Report/ folder.
